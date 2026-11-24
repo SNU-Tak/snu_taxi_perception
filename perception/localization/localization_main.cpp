@@ -1,0 +1,11 @@
+#include "perception/localization/localization_node.hpp"
+
+#include <rclcpp/rclcpp.hpp>
+
+int main(int argc, char** argv) {
+  rclcpp::init(argc, argv);
+  auto node = snu_taxi::make_localization_node();
+  rclcpp::spin(node);
+  rclcpp::shutdown();
+  return 0;
+}
